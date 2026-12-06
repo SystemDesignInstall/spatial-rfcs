@@ -85,3 +85,4 @@ proposal → draft → proposed → accepted → ratified → superseded
 | RFC-0008 | Production reconstruction backend architecture |
 | RFC-0009 | Calibration artifact & canonical camera calibration model |
 | RFC-0010 | Artifact instance index and recovery — draft |
+| RFC-0011 | Authenticated remote execution and distributed task dispatch — draft |
